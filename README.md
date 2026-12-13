@@ -8,7 +8,7 @@ The objective is to transform raw e-commerce data into meaningful business insig
 
 ## Tools & Technologies
 
-- **Python:** Data cleaning, manipulation, and analysis
+- **Python:** Data cleaning, manipulation, and Data analysis
 - **Pandas & NumPy:** Data processing and calculations
 - **Matplotlib & Seaborn:** Data visualization
 - **Power BI:** Interactive dashboards and business reporting
