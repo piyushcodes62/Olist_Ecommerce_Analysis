@@ -87,6 +87,22 @@ The interactive dashboard contains three pages:
 2. **Product & Geographic Analysis** – Product category performance, customer distribution, and top sellers.
 3. **Customer & Delivery Intelligence** – Review distribution, delivery performance, and customer satisfaction.
 
+### Dashboard Screenshots
+
+#### 1. Executive Overview
+
+![Executive Overview](powerBI%20REPORTS_SS/executive_overview_POWER_BI.png)
+
+#### 2. Product & Geographic Analysis
+
+![Product & Geographic Analysis](powerBI%20REPORTS_SS/Product%26GeographicAnalysis_POWERBI.png)
+
+#### 3. Customer & Delivery Intelligence
+
+![Customer & Delivery Intelligence](powerBI%20REPORTS_SS/Customer%26Delivery%20Intelligence_POWERBI.png)
+
+**Download the interactive Power BI report:** [Olist_Ecommerce_Analysis.pbix](Olist_Ecommerce_Analysis.pbix)
+
 ## Project Deliverables
 
 - Python analysis notebook
